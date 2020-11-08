@@ -15,7 +15,7 @@ On the application setup, it will ask you to locate the **game executable** and 
 
 The **game executable** is located simply right in the game directory, should be named **WDC.exe**
 
-The *mods* folder in the case of this Game version is simply the *Archives* folder in the Definitive Series Game Directory.
+The **mods** folder in the case of this Game version is simply the **Archives** folder in the Definitive Series Game Directory.
 
 ### Game Version: Other
 The "Other" Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with. 
