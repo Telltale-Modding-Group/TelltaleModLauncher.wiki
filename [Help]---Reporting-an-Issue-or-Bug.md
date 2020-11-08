@@ -14,9 +14,9 @@ If it relates to a file, be sure to also upload/attach the file to your issue re
 ***The more information you provide us about the bug/issue, the better it is for us to quickly understand, reproduce, and patch the issue.***
 
 ## Example Issue
-This is an example of what we want to see in an issue. Of course the more information you provide us, the better. But this is just an example.
+***This is an example of what we want to see in an issue. Of course the more information you provide us, the better. But this is just an example.***
 
-Title: Can't add a mod file!
+Issue Title: Can't add a mod file!
 
 I can't add a mod file. The mod is Load Any Level, version 4. I currently have the "The Walking Dead Definitive Series" Game Version selected. 
 
