@@ -26,10 +26,11 @@ The mod file is a .zip file with the following contents
 - _resdesc_50_Menu_LoadAnyLevel.lua
 - WDC_pc_Boot_data_LoadAnyLevel.ttarch2
 - WDC_pc_Menu_data_LoadAnyLevel.ttarch2
-(attach mod file to issue)
 
 Steps to recreate the issue.
 1. Download the attached mod file
 2. Open the mod launcher and select the "The Walking Dead Definitive Series" Game Version.
 3. Add the mod file to the launcher, and it prompts you with the error. "Can't add mod file!".
+
+(Mod file attached to issue for us to download and use)
 
