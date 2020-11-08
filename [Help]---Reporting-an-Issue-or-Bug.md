@@ -14,8 +14,11 @@ Title: Can't add a mod file!
 I can't add a mod file. The mod is Load Any Level, version 4. I currently have the "The Walking Dead Definitive Series" Game Version selected. 
 
 My Game Executable directory is this
+
 > A:\\Steam\\twd-definitive\\twd_definitive_edition\\WDC.exe
+
 And my Game Mods directory is this
+
 > A:\\Steam\\twd-definitive\\twd_definitive_edition\\Archives
 
 The mod file is a .zip file with the following contents
