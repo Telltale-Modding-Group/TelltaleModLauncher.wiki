@@ -18,9 +18,7 @@ The **Game Executable** is located simply right in the Game Directory, should be
 The **Mods** folder in the case of this Game version is simply the **Archives** folder in the Definitive Series Game Directory.
 
 ### Game Version: Other
-The "Other" Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with. 
-
-**Do know that if you wish to use this, that there is a good chance that it won't work well with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.**
+This Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with. **Do know that if you wish to use this, that there is a good chance that it won't work with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.**
 
 But your welcome to try it if you wish.
 
