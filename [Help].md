@@ -1,2 +1,7 @@
 # Help
-This is currently being written and worked on.
+
+This is the help section for the Telltale Mod Launcher. More information is currently being written.
+
+## Table of Contents
+- [Interface](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-Interface)
+- [Reporting and Issue Or Bug](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)
