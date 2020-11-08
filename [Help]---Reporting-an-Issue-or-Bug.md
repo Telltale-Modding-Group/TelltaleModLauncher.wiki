@@ -9,7 +9,7 @@ Please write in a detailed and concise manner, explaining what the issue/bug is.
 
 More importantly, you also need to be able to reproduce the error. If your able to do so, please write in a detailed and concise manner each step that needs to be taken in order for us to recreate the error and patch it. 
 
-If it relates to a file, be sure to also upload/attach the file to your issue report. 
+If this is an issue related to a file, be sure to also upload/attach the file to your issue report. 
 
 ***The more information you provide us about the bug/issue, the better it is for us to quickly understand, reproduce, and patch the issue.***
 
@@ -41,5 +41,5 @@ Steps to recreate the issue.
 2. Open the mod launcher and select the "The Walking Dead Definitive Series" Game Version.
 3. Add the mod file to the launcher, and it prompts you with the error. "Can't add mod file!".
 
-(Mod file attached to issue for us to download and use)
+***(Mod file attached to issue for us to download and use)***
 
