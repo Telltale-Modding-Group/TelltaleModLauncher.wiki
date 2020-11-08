@@ -1,1 +1,1 @@
-Launcher Help, this is being written.
+Launcher Help, this is currently being written.
