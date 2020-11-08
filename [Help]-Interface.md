@@ -1,6 +1,4 @@
 # Interface 
-This is currently being written and worked on.
-
 As of version 0.5, which is an alpha release, there are likely bugs to be found. If you come across an issue please go [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug) and read the instructions on how to post us an issue.
 
 The Game Versions currently supported by the launcher (as of 0.5 release) are
