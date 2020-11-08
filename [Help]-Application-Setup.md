@@ -10,14 +10,14 @@ Application Installation is fairly simple. You download the latest release from 
 
 This details how each game version should be setup.
 
-### Game Version: The Walking Dead Definitive Series
+### [Game Version] The Walking Dead Definitive Series
 On the application setup, it will ask you to locate the **game executable** and also the **mods* folder**. 
 
 The **Game Executable** is located simply right in the Game Directory, should be named **WDC.exe**
 
 The **Mods** folder in the case of this Game version is simply the **Archives** folder in the Definitive Series Game Directory.
 
-### Game Version: Other
+### [Game Version] Other
 This Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with. **Do know that if you wish to use this, that there is a good chance that it won't work with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.**
 
 But your welcome to try it if you wish.
