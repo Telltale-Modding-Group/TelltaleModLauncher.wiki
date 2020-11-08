@@ -10,16 +10,23 @@ The Game Versions currently supported by the launcher (as of 0.5 release) are
 Setting the Creator Dependencies are not required to use the application.
 
 ## Launcher Menu
+
 This is the main menu for launching the currently selected game version. You can also swap the currently selected game version for another using the dropdown. In addition to that, it also notes how many mods you currently have installed.
+
+If your game is not setup properly, these options will be greyed out and will require you to setup the game properly (this should have been configured in the Setup Wizard upon starting the application. However, you can also configure these options in the settings tab.)
 
 ## Mod Manager Menu
 
+This is the main menu for managing the mods for your selected game version.
 
+The top caption in the window indicates what version you currently have selected.
 
-### Game Version: The Walking Dead Definitive Series
-On the application setup, it will ask you to locate the game executable and also the "mods" folder. The mods folder in the case of this Game version is simply the "Archives" folder in the Game Directory.
+The Mod List is the largest part of the Mod Manager menu, here you can view and manage your mods. You can also right-click on a mod to view/remove.
 
-### Game Version: Other
-The "Other" Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with. Do know that if you wish to use this, that there is a good chance that it won't work well with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.
+Below the Mod List contains functions for the Mod Manager from left to right.
+- **Plus Icon** is for adding mods (mod files are .zip files)
+- **Minus Icon** is for removing a mod (a mod must be selected in order for you to remove one)
+- **Eye Icon** is for viewing the contents/properties of the mod.
+- **Trash Icon** is for purging/removing all of the mods that are currently found in the directory. Clicking this will warn you if you wish to perform the action.
 
 More details are being written...
