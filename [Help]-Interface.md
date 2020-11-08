@@ -1,7 +1,7 @@
 # Interface 
 This is currently being written and worked on.
 
-As of version 0.5, which is an alpha release, there are likely bugs to be found. If you come across an issue please post the issue [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/issues) and be sure to list the steps in detail on how to re-create the issue.
+As of version 0.5, which is an alpha release, there are likely bugs to be found. If you come across an issue please go [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug) and read the instructions on how to post us an issue.
 
 The Game Versions currently supported by the launcher (as of 0.5 release) are
 - The Walking Dead Telltale Definitive Series
@@ -10,9 +10,11 @@ The Game Versions currently supported by the launcher (as of 0.5 release) are
 Setting the Creator Dependencies are not required to use the application.
 
 ## Launcher Menu
-This is the main menu for launching the currently selected game version. You can also swap the currently selected game version for another.
+This is the main menu for launching the currently selected game version. You can also swap the currently selected game version for another using the dropdown. In addition to that, it also notes how many mods you currently have installed.
 
 ## Mod Manager Menu
+
+
 
 ### Game Version: The Walking Dead Definitive Series
 On the application setup, it will ask you to locate the game executable and also the "mods" folder. The mods folder in the case of this Game version is simply the "Archives" folder in the Game Directory.
