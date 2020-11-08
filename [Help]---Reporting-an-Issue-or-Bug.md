@@ -18,7 +18,9 @@ If it relates to a file, be sure to also upload/attach the file to your issue re
 
 Issue Title: Can't add a mod file!
 
-I can't add a mod file. The mod is Load Any Level, version 4. I currently have the "The Walking Dead Definitive Series" Game Version selected. 
+I can't add a mod file. The mod is Load Any Level, version 4 which I got from here. 
+https://github.com/droyti/LoadAnyLevel/releases/tag/v4.0-er1
+I currently have the "The Walking Dead Definitive Series" Game Version selected. 
 
 My Game Executable directory is this
 
