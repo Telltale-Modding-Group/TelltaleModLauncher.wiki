@@ -7,7 +7,7 @@ The Game Versions currently supported by the launcher (as of 0.5 release) are
 - The Walking Dead Telltale Definitive Series
 - Other
 
-Setting the Creator Dependencies are not required to use the application.
+**The Creator Dependencies are not required to use the application and don't have to be set as of version 0.5.**
 
 ## Launcher Menu
 
@@ -29,4 +29,39 @@ Below the Mod List contains functions for the Mod Manager from left to right.
 - **Eye Icon** is for viewing the contents/properties of the mod.
 - **Trash Icon** is for purging/removing all of the mods that are currently found in the directory. Clicking this will warn you if you wish to perform the action.
 
-More details are being written...
+## Create Menu
+
+This menu is a hub to launch the mod creator tools. **As of version v0.5 these creator tools have not been implemented yet.**
+- **Script Mod** opens the editor for creating scripting mods.
+- **Audio Mod** opens the editor for creating sound mods.
+- **Texture Mod** opens the editor for creating texture mods.
+- **View Archive** opens the editor for viewing TTARCH2 archive contents.
+
+## Settings Menu
+
+This menu contains the settings for the application
+
+### Application Settings
+
+This section contains settings for the application itself
+
+- **Default Game Version** specifies the default game that you want the launcher to select and boot with the next time you open the application.
+- **Light Theme** changes the default UI theme in the application to a lighter theme
+
+### Game Settings
+
+This section contains settings for your current game version that has been selected through the Launcher menu.
+
+- **Current Game:** notes the game version you currently have selected through the Launcher menu.
+- **Game Directory Executable** is the location of the game executable (.exe) for your game version.
+- **Game Mods Directory** is the location of your mods folder for your game version. This is where the mod manager manages looks and manages your mods for your selected game version.
+- **ttarchexe Game Enum** is the value used for the 'ttarchext' application for extracting and rebuilding game archives.
+
+### Creator Dependencies
+
+This section contains settings for the mod creator tools.
+As of version 0.5 these are not required for the application to function (the creator tools have not been implemented yet)
+
+- **ttarchxe Executable Path** contains the location for the ttarchext application.
+- **Lua Compiler Executable  Path** contains the location for the lua compiler application.
+- **Lua Decompiler Executable Path** contains the location for the lua decompiler application.
