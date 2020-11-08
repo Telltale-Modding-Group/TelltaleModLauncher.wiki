@@ -1,6 +1,8 @@
 # Launcher Help
 This is currently being written and worked on.
 
+As of version 1.0, which is an alpha release there are likely bugs to be found. If you come across an issue please post the issue [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/issues) and be sure to list the steps in detail on how to re-create the issue.
+
 The Game Versions currently supported by the launcher (as of 1.0 release) are
 - The Walking Dead Telltale Definitive Series
 - Other
