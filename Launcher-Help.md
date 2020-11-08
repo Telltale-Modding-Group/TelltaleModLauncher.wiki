@@ -7,6 +7,8 @@ The Game Versions currently supported by the launcher (as of 0.5 release) are
 - The Walking Dead Telltale Definitive Series
 - Other
 
+Setting the Creator Dependencies are not required to use the application.
+
 ### Game Version: The Walking Dead Definitive Series
 On the application setup, it will ask you to locate the game executable and also the "mods" folder. The mods folder in the case of this Game version is simply the "Archives" folder in the Game Directory.
 
