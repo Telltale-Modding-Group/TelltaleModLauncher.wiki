@@ -1,6 +1,6 @@
 # Application Setup
 
-This page details how to set up the application and the supported game versions properly. Be sure you pay close attention and do exactly as written. Do note that more details are being written...
+This page details how to set up the application and the supported game versions properly. Be sure you pay close attention and do exactly as written.
 
 ## Application Installation
 
