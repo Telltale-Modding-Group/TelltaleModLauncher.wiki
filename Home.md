@@ -1,6 +1,6 @@
-Welcome to the TelltaleModLauncher wiki!
+##Welcome to the TelltaleModLauncher wiki!
 
-This is the home page for all information regarding the Telltale Mod Launcher.
+** This is the home page for all information regarding the Telltale Mod Launcher. **
 
 ## Table of Contents
 
