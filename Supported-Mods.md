@@ -6,13 +6,13 @@ More mods will be added in the future as more are created.
 
 # Mods
 ### [Load Any Level](https://github.com/droyti/LoadAnyLevel)
-- Author: [droyti](https://github.com/droyti)
-- Supported Versions: [3.1](https://github.com/droyti/LoadAnyLevel/releases/tag/v3.1)
-- Supported Game Versions: The Walking Dead Telltale Definitive Edition
-- Summary: A mod for The Walking Dead: The Telltale Definitive Series that lets you load any level in the game.
+- **Author:** [droyti](https://github.com/droyti)
+- **Supported Versions:** [3.1](https://github.com/droyti/LoadAnyLevel/releases/tag/v3.1)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** A mod for The Walking Dead: The Telltale Definitive Series that lets you load any level in the game.
 
 ### [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)
-- Author: [changemymindpls](https://github.com/changemymindpls)
-- Supported Versions: [1.0](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler/releases)
-- Supported Game Versions: The Walking Dead Telltale Definitive Edition
-- Summary: Disables Graphic Black for Season 4 to allow for more graphical uniformity for those who wish to play the games without the post effect.
+- **Author:** [changemymindpls](https://github.com/changemymindpls)
+- **Supported Versions:** [1.0](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler/releases)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** Disables Graphic Black for Season 4 to allow for more graphical uniformity for those who wish to play the games without the post effect.
