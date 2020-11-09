@@ -3,12 +3,14 @@
 **This page is meant to contain the links to all of the supported mods by the [Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher).**
 
 # Mods
-### [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)
-- Author: changemymindpls
-- Supports Versions: 1.0 and above
-- Supported Game Versions: The Walking Dead Telltale Definitive Edition
-
 ### [Load Any Level](https://github.com/droyti/LoadAnyLevel)
 - Author: droyti
 - Supports Versions: 3.1
 - Supported Game Versions: The Walking Dead Telltale Definitive Edition
+- Summary: A mod for The Walking Dead: The Telltale Definitive Series that lets you load any level in the game.
+
+### [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)
+- Author: changemymindpls
+- Supports Versions: 1.0 and above
+- Supported Game Versions: The Walking Dead Telltale Definitive Edition
+- Summary: Disables Graphic Black for Season 4 to allow for more graphical uniformity for those who wish to play the games without the post effect.
