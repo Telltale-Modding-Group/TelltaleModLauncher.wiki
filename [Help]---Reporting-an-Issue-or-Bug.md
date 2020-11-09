@@ -3,9 +3,9 @@ Welcome to the Issue/Bug Reporting page for the Telltale Mod Launcher. This is m
 If you happen to come across a bug, or an issue with the Mod Launcher. Please report the issue [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/issues)
 
 ## What to write when putting an issue
-Please write in a detailed and concise manner, explaining what the issue/bug is. 
+PLEASE write in a detailed and concise manner, explaining what the issue/bug is. 
 
-More importantly, you also need to be able to reproduce the error. If your able to do so, please write in a detailed and concise manner each step that needs to be taken in order for us to recreate the error and patch it. 
+More importantly, you also need to be able to ***reproduce*** the error. You need to be able to reproduce the error that occurs, otherwise, it will be very difficult for us to track down the case in which the error you are receiving happens. If you're able to reproduce it, then be sure to write the clear and concise steps needed to be taken in order for us to recreate the error ourselves and patch it. 
 
 If this is an issue related to a file, be sure to also upload/attach the file to your issue report. 
 
