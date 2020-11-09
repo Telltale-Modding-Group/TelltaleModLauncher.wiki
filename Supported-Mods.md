@@ -1,6 +1,6 @@
-Welcome! 
+## Welcome! 
 
-**This page is meant to contain the links to all of the supported mods by the mod launcher.**
+** This page is meant to contain the links to all of the supported mods by the [Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher). **
 
 #Mods
 ### [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)
