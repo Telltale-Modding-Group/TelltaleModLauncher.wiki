@@ -2,7 +2,7 @@
 
 This page details how to set up the application and the supported game versions properly. Be sure you pay close attention and do exactly as written.
 
-## Application Installation
+## Installation
 
 Application Installation is fairly simple. You download the latest release from [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/releases). Create a folder that will contain the launcher, and simply extract the zip file contents to the that you created. After that simply run the **TelltaleModLauncher.exe** to run the launcher.
 
