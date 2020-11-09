@@ -2,6 +2,8 @@
 
 **This page is meant to contain the links to all of the supported mods by the [Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher).**
 
+More mods will be added in the future as more are created.
+
 # Mods
 ### [Load Any Level](https://github.com/droyti/LoadAnyLevel)
 - Author: [droyti](https://github.com/droyti)
