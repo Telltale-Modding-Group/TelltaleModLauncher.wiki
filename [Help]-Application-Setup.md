@@ -25,6 +25,6 @@ But your welcome to try it if you wish, be sure to detail your experiences and i
 
 ## Creator Dependencies
 
-As of version **v0.5** these are not required yet for application usage or setup. 
+**As of version v0.5 these are not required yet for application usage or setup.**
 
 In future releases, these dependencies will be automatically included and assigned for your convenience upon installing the application.
