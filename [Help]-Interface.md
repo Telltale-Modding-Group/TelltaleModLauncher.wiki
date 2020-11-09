@@ -1,11 +1,11 @@
 # Interface 
-As of version 0.5, which is an alpha release, there are likely bugs to be found. If you come across an issue please go [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug) and read the instructions on how to post us an issue.
+As of the alpha releases, there are likely bugs to be found. If you come across an issue please go [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug) and read the instructions on how to post us an issue to help us out.
 
-The Game Versions currently supported by the launcher (as of 0.5 release) are
+The Game Versions currently supported by the launcher are
 - The Walking Dead Telltale Definitive Series
 - Other
 
-**The Creator Dependencies are not required to use the application and don't have to be set as of version 0.5.**
+**The Creator Dependencies are not required to use the application and don't have to be set.**
 
 ## Launcher Menu
 
@@ -27,9 +27,11 @@ Below the Mod List contains functions for the Mod Manager from left to right.
 - **Eye Icon** is for viewing the contents/properties of the mod.
 - **Trash Icon** is for purging/removing all of the mods that are currently found in the directory. Clicking this will warn you if you wish to perform the action.
 
+Double-clicking (or right-clicking) on a selected mod will bring up a "View Mod" window which reveals the contents and properties of the mod. In the View Mod window, you can also read .txt files by double-clicking (or right-clicking).
+
 ## Create Menu
 
-This menu is a hub to launch the mod creator tools. **As of version v0.5 these creator tools have not been implemented yet.**
+This menu is a hub to launch the mod creator tools. **These creator tools have not been implemented yet.**
 - **Script Mod** opens the editor for creating scripting mods.
 - **Audio Mod** opens the editor for creating sound mods.
 - **Texture Mod** opens the editor for creating texture mods.
@@ -58,7 +60,7 @@ This section contains settings for your current game version that has been selec
 ### Creator Dependencies
 
 This section contains settings for the mod creator tools.
-As of version 0.5 these are not required for the application to function (the creator tools have not been implemented yet)
+These are not required for the application to function (the creator tools have not been implemented yet)
 
 - **ttarchxe Executable Path** contains the location for the ttarchext application.
 - **Lua Compiler Executable  Path** contains the location for the lua compiler application.
