@@ -16,6 +16,8 @@ If this is an issue related to a file, be sure to also upload/attach the file to
 
 Issue Title: Can't add a mod file!
 
+App Version: v0.5.0
+
 I can't add a mod file. The mod is Load Any Level, version 4 which I got from here. 
 https://github.com/droyti/LoadAnyLevel/releases/tag/v4.0-er1
 I currently have the "The Walking Dead Definitive Series" Game Version selected. 
