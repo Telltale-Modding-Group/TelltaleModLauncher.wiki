@@ -16,3 +16,9 @@ More mods will be added in the future as more are created.
 - **Supported Versions:** [1.0](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler/releases)
 - **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
 - **Summary:** Disables Graphic Black for Season 4 to allow for more graphical uniformity for those who wish to play the games without the Graphic Black post effect.
+
+### [Ambience](https://github.com/droyti/Ambience)
+- **Author:** [droyti](https://github.com/droyti)
+- **Supported Versions:** [1.0](https://github.com/droyti/Ambience/releases/tag/v-pb1)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** Ambience is a mod for The Walking Dead: The Telltale Definitive Series that allows you to free-roam the boarding school.
