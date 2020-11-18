@@ -2,6 +2,8 @@
 Welcome to the Issue/Bug Reporting page for the Telltale Mod Launcher. This is meant to help guide you on how to report an issue to us.
 If you happen to come across a bug, or an issue with the Mod Launcher. Please report the issue [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/issues)
 
+***Reporting issues allow you to help us improve the application through increased stability and/or more features.***
+
 ## What to write when putting an issue
 PLEASE write in a detailed and concise manner, explaining what the issue/bug is. 
 
