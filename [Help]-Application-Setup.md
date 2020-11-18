@@ -17,9 +17,11 @@ On the application setup, it will ask you to locate the **game executable** and 
 - The **Mods** folder in the case of ***The Walking Dead Definitive Series*** is simply the **Archives** folder which is located in the Game Directory.
 
 ### [Game Version] Other
-**THIS IS NOT REQUIRED FOR APPLICATION SETUP** This Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with.
+**THIS IS NOT REQUIRED FOR APPLICATION SETUP** 
 
-**Do know that if you wish to use this, that there is a good chance that it won't work with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.**
+This Game Version can be utilized to test/use unsupported Games that the launcher has not been tested with.
+
+***Do know that if you wish to use this, that there is a good chance that it won't work with the given Game as currently the Launcher has been designed and tested extensively with the Walking Dead Telltale Definitive Series.***
 
 But your welcome to try it if you wish, be sure to detail your experiences and issues that you encounter and post it as an issue [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/issues).
 
