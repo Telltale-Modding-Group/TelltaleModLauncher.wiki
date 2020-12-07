@@ -4,9 +4,11 @@ This page details how to set up the application and the supported game versions 
 
 ## DISCLAIMER
 
-**Backing up your game or game files is not required!** The mod launcher is non-destructive to the game files and neither are the mods that are supported by the launcher. 
+### Backing up your game or game files is not required!
 
-The mods themselves that are built using our tools (unless otherwise stated) leverage the patch system that the Telltale Tool uses, which simply loads in patch archives ontop of the original ones without overwriting anything. This makes it very convenient for both installation/uninstallation and takes up far less space on the disk than full replacement archives.
+The mod launcher is non-destructive to the game files and neither are the mods that are supported by the launcher. 
+
+The mods themselves that are built using our tools (unless otherwise stated) leverage the patch system that the Telltale Tool uses, which simply loads in patch archives ontop of the original ones without overwriting anything. This makes it very convenient for both installation/uninstallation and takes up far less space on the disk than full replacement archives. It does not destroy nor modify any of your original game files, so again. **Backing up your game or game files is not required!**
 
 ## Installation
 
