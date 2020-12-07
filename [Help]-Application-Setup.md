@@ -10,6 +10,8 @@ Application Installation is fairly simple. You download the latest release from 
 
 This details how each game version should be setup.
 
+**DISCLAIMER: Backing up your game or game files is not required!** The mod launcher is non-destructive to the game files and neither are the mods that are supported by the launcher. The mods themselves that are built using our tools leverage the patch system that the Telltale Tool uses, which simply loads in patch archives ontop of the original ones without overwriting anything. This makes it very convenient for both installation/uninstallation and takes up far less space on the disk than full replacement archives.
+
 ### [Game Version] The Walking Dead Definitive Series
 On the application setup, it will ask you to locate the **game executable** and also the **mods folder**. 
 
