@@ -41,4 +41,10 @@ Once it has been added, the mod should show up on the list view as seen below (I
 
 ![Screenshot 5](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/blob/main/screenshots/mod-install-tut/4-done.png)
 
-Just like that, we've installed the [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler) for the Definitive Series! It's very simple and this process applies to any other mods that are [supported](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/Supported-Mods) by the Mod Launcher. If you wish to remove the mod you simply select the mod in the list view and click the '-' icon to remove the mod.
+## Finished!
+
+Just like that, we've installed the [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler) for the Definitive Series! 
+
+It's very simple and this process applies to any other mods that are [supported](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/Supported-Mods) by the Mod Launcher. 
+
+If you wish to remove the mod you simply select the mod in the list view and click the '-' icon to remove the mod.
