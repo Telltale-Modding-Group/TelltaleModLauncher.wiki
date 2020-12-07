@@ -2,6 +2,12 @@
 
 This page details how to set up the application and the supported game versions properly. Be sure you pay close attention and do exactly as written.
 
+## DISCLAIMER
+
+**Backing up your game or game files is not required!** The mod launcher is non-destructive to the game files and neither are the mods that are supported by the launcher. 
+
+The mods themselves that are built using our tools (unless otherwise stated) leverage the patch system that the Telltale Tool uses, which simply loads in patch archives ontop of the original ones without overwriting anything. This makes it very convenient for both installation/uninstallation and takes up far less space on the disk than full replacement archives.
+
 ## Installation
 
 Application Installation is fairly simple. You download the latest release from [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/releases). Create a folder that will contain the launcher, and simply extract the zip file contents to the that you created. After that simply run the **TelltaleModLauncher.exe** to run the launcher.
@@ -9,10 +15,6 @@ Application Installation is fairly simple. You download the latest release from 
 ## Games Setup
 
 This details how each game version should be setup.
-
-### DISCLAIMER
-
-**Backing up your game or game files is not required!** The mod launcher is non-destructive to the game files and neither are the mods that are supported by the launcher. The mods themselves that are built using our tools leverage the patch system that the Telltale Tool uses, which simply loads in patch archives ontop of the original ones without overwriting anything. This makes it very convenient for both installation/uninstallation and takes up far less space on the disk than full replacement archives.
 
 ### [Game Version] The Walking Dead Definitive Series
 On the application setup, it will ask you to locate the **game executable** and also the **mods folder**. 
