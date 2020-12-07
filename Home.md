@@ -6,6 +6,7 @@
 
 ### [Help](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D)
 1. [Application Setup](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-Application-Setup)
-2. [Interface](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-Interface)
-3. [Reporting Issue/Bugs](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)
+2  [Installing Mods](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-How-to-Install-a-Mod)
+3. [Interface](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-Interface)
+4. [Reporting Issue/Bugs](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)
 ### [Supported Mods](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/Supported-Mods)
