@@ -1,6 +1,6 @@
 # Installing a Mod
 
-This is a tutorial on how to install a mod using the launcher. **SPOILERS**: It's really simple. 
+This is a tutorial on how to install a mod using the launcher. ***SPOILERS: It's really simple.*** 
 
 For this tutorial, I will be using the [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler) as an example.
 
