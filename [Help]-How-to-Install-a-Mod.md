@@ -6,7 +6,11 @@ For this tutorial, I will be using the [Graphic Black Disabler for S4](https://g
 
 ## Step 1: Downloading a Mod
 
-**Once again, I am using the [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler) as an example.** Typically where you get a mod for the given game can vary. Generally, the mods that me (changemymindpls) and droyti put out are on GitHub since we like to share our source code on how we accomplish projects. In the case of this mod "[Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)", you would download only the first zip file uploaded to the repository (not the source code).
+**Once again, I am using the [Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler) as an example.** 
+
+Typically where you get a mod for the given game can vary vastly. Generally, the mods that me (changemymindpls) and droyti put out are on GitHub since we like to share our source code on how we accomplish projects. 
+
+In the case of this mod "[Graphic Black Disabler for S4](https://github.com/changemymindpls/TTDS-GraphicBlackDisabler)" which is on GitHub, you would download only the first zip file uploaded to the repository (not the source code).
 
 ![Screenshot 1](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/blob/main/screenshots/mod-install-tut/1-download.png)
 
