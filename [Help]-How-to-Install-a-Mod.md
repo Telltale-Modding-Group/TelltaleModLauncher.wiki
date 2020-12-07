@@ -23,7 +23,7 @@ The folder of the mod and inside the folder should be contents like shown here.
 ![Screenshot 3](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/blob/main/screenshots/mod-install-tut/1_2archive.png)
 
 Mod files should contain the following...
-- **.json** - information about the mod, and also details the files associated with the mod
+- **.json** - information about the mod. This is **CRITICAL** for the mod launcher as it also details the files associated with the mod and uses that to keep track of files and know what to remove when removing a mod.
 - **.lua** - lua resource description scripts that describe where the mod archives will be placed and loaded in when playing the game
 - **.ttarch** - the main archive files themselves containing the necessary data or scripts associated with the mod.
 
