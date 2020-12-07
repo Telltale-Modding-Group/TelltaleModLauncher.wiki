@@ -27,7 +27,7 @@ Mod files should contain the following...
 - **.lua** - lua resource description scripts that describe where the mod archives will be placed and loaded in when playing the game
 - **.ttarch** - the main archive files themselves containing the necessary data or scripts associated with the mod.
 
-On occasion, some mods could contain extra files necessary for the mod. Generally, however, they should all be found in the contents of the mod zip file.
+On occasion, some mods could contain extra files necessary for the mod. Generally, however, they should all be found in the contents of the mod zip file here and the launcher will handle everything.
 
 ## Step 2: Installing the Mod
 
