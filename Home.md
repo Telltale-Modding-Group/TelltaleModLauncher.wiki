@@ -2,6 +2,8 @@
 
 **This is the home page for all information regarding the Telltale Mod Launcher.**
 
+**More information and pages will be written with new application updates.**
+
 ## Table of Contents
 
 ### [Help](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D)
