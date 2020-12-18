@@ -28,3 +28,9 @@ More mods will be added in the future as more are created.
 - **Supported Versions:** [1.0](https://github.com/changemymindpls/TTDS-MenuRain/releases)
 - **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
 - **Summary:** This simple mod adds rain to the menu scene for the The Walking Dead Telltale Definitive Edition, complete with full rain effects and sound!
+
+### [Weapon Sounds Overhaul](https://github.com/changemymindpls/TTDS-WPNSoundOverhaul)
+- **Author:** [changemymindpls](https://github.com/changemymindpls)
+- **Supported Versions:** [2.0](https://github.com/changemymindpls/TTDS-WPNSoundOverhaul/releases)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** This mod replaces most of the weapon sounds in the TWD Definitive Series Season One and Two with more rich and punchier sounds.
