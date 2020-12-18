@@ -22,3 +22,9 @@ More mods will be added in the future as more are created.
 - **Supported Versions:** [1.0](https://github.com/droyti/Ambience/releases/tag/v-pb1)
 - **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
 - **Summary:** Ambience is a mod for The Walking Dead: The Telltale Definitive Series that allows you to free-roam the boarding school.
+
+### [Menu Rain](https://github.com/changemymindpls/TTDS-MenuRain)
+- **Author:** [changemymindpls](https://github.com/changemymindpls)
+- **Supported Versions:** [1.0](https://github.com/changemymindpls/TTDS-MenuRain/releases)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** This simple mod adds rain to the menu scene for the The Walking Dead Telltale Definitive Edition, complete with full rain effects and sound!
