@@ -2,7 +2,7 @@
 
 **This page is meant to contain the links to all of the supported mods by the [Telltale Mod Launcher](https://github.com/Telltale-Modding-Group/TelltaleModLauncher).**
 
-It's important that you **pay attention** to the **supported version numbers*** as some of the older versions of the mods listed are not supported.
+It's important that you **pay attention** to the ***supported version numbers*** as some of the older versions of the mods listed are not supported.
 
 More mods will be added in the future as more are created.
 
