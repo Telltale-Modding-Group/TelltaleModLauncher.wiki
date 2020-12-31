@@ -36,3 +36,9 @@ More mods will be added in the future as more are created.
 - **Supported Versions:** [2.0](https://github.com/changemymindpls/TTDS-WPNSoundOverhaul/releases)
 - **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
 - **Summary:** This mod replaces most of the weapon sounds in the TWD Definitive Series Season One and Two with more rich and punchier sounds.
+
+### [Definitive Edition Lighting Improvements](https://github.com/changemymindpls/TTDS-Relighting)
+- **Author:** [changemymindpls](https://github.com/changemymindpls)
+- **Supported Versions:** [0.1](https://github.com/changemymindpls/TTDS-Relighting/releases)
+- **Supported Game Versions:** The Walking Dead Telltale Definitive Edition
+- **Summary:** This mod sets out to "Relight" and improve the many scenes that are in the Definitive Edition.
