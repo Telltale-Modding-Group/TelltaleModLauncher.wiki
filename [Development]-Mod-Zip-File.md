@@ -21,7 +21,7 @@ Generally, a mod zip archive will have the files detailed here, but depending on
 
 The .json file is the crutch for the Mod Launcher. It details information about the mod, but more importantly, it describes how to place files within a game.
 
-`
+```
 {
    "ModJsonFormatVersion": "v1.0"
   "ModDisplayName": "Mod Display Nmae",
@@ -38,4 +38,4 @@ The .json file is the crutch for the Mod Launcher. It details information about 
   "ModInfoJson_FilePath": "Path"
   "ModResourcePriority": 700
 }
-`
+```
