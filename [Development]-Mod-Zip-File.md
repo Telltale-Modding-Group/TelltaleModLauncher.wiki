@@ -1,6 +1,8 @@
 # Mod Zip File Details
 
-This page details what kind of structure the Mod Launcher uses and recognizes for mod zip files. This same structure is also generated and used by the Telltale Script Editor automatically. However, if you are developing a mod file for an unsupported game (or it's unsupported currently by the tools) then this page will help you detail how you should structure the zip file for the Mod Launcher to recognize it.
+This page details what kind of structure the Mod Launcher uses and recognizes for mod zip files. *(This similar structure is also generated and used by the Telltale Script Editor automatically)*. 
+
+If you are developing a Mod for game that is likely unsupported by the tools then this page will help you detail how you should structure the zip file for the Mod Launcher to recognize it.
 
 ## Structure
 
