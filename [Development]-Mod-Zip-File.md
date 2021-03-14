@@ -39,6 +39,8 @@ The .json file is the crutch for the Mod Launcher. It details information about 
 }
 ```
 
+### Json variable descriptions
+
 - **ModJsonFormatVersion** - This variable is a *string* that indicates what format version the json file is written in.
 - **ModDisplayName** - This variable is a *string* that indicates the display name of the mod (shown by the launcher)
 - **ModVersion** - This variable is a *string* that indicates the version of the mod (shown by the launcher)
