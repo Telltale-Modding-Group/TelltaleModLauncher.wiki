@@ -23,7 +23,7 @@ The .json file is the crutch for the Mod Launcher. It details information about 
 
 ```
 {
-   "ModJsonFormatVersion": "v1.0"
+  "ModJsonFormatVersion": "v1.0"
   "ModDisplayName": "Mod Display Nmae",
   "ModVersion": "1.0",
   "ModAuthor": "Author Name",
