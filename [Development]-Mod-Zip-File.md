@@ -39,3 +39,13 @@ The .json file is the crutch for the Mod Launcher. It details information about 
   "ModResourcePriority": 700
 }
 ```
+
+- **ModJsonFormatVersion** - 
+- **ModDisplayName** - 
+- **ModVersion** - 
+- **ModAuthor** - 
+- **ModCompatibility** - 
+- **ModFiles** - 
+- **ModFilesGameDirectory** - 
+- **ModInfoJson_FilePath** - 
+- **ModResourcePriority** - 
