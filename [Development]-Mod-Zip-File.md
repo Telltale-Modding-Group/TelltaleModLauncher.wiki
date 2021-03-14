@@ -22,20 +22,20 @@ Generally, a mod zip archive will have the files detailed here, but depending on
 The .json file is the crutch for the Mod Launcher. It details information about the mod, but more importantly, it describes how to place files within a game.
 
 `
-`{`
-  `"ModJsonFormatVersion": "v1.0"`
-  `"ModDisplayName": "Mod Display Nmae",`
-  `"ModVersion": "1.0",`
-  `"ModAuthor": "Author Name",`
-  `"ModCompatibility": "The_Walking_Dead_Definitive_Edition",`
-  `"ModFiles": [`
-    `"archive1.ttarch2",`
-    `"_resdesc_50_Mod.lua",`
-    `"WDC_pc_WalkingDead401_data_Mod.ttarch2",`
-    `"_resdesc_50_WalkingDead401_Mod.lua"`
-  `]`
-  `"ModFilesGameDirectory": []`
-  `"ModInfoJson_FilePath": "Path"`
-  `"ModResourcePriority": 700`
-`}`
+{
+   "ModJsonFormatVersion": "v1.0"
+  "ModDisplayName": "Mod Display Nmae",
+  "ModVersion": "1.0",
+  "ModAuthor": "Author Name",
+  "ModCompatibility": "The_Walking_Dead_Definitive_Edition",
+  "ModFiles": [
+    "archive1.ttarch2",
+    "_resdesc_50_Mod.lua",
+    "WDC_pc_WalkingDead401_data_Mod.ttarch2",
+    "_resdesc_50_WalkingDead401_Mod.lua"
+  ]
+  "ModFilesGameDirectory": []
+  "ModInfoJson_FilePath": "Path"
+  "ModResourcePriority": 700
+}
 `
