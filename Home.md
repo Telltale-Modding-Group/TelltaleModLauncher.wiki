@@ -2,7 +2,7 @@
 
 **This is the home page for all information regarding the Telltale Mod Launcher.**
 
-**More information and pages will be written with new application updates.**
+*More information and pages will be written with new application updates.*
 
 ## Table of Contents
 
