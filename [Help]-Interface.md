@@ -31,6 +31,8 @@ Double-clicking (or right-clicking) on a selected mod will bring up a "View Mod"
 
 ## Create Menu
 
+**DISCLAIMER - IN THE NEXT RELEASE V0.7.0 THIS TAB WILL BE REMOVED AS IT'S NO LONGER NECESSARY. CREATION FUNCTIONALITY IS MOVING TO THE [TELLTALE SCRIPT EDITOR](https://github.com/Telltale-Modding-Group/Telltale-Script-Editor)**
+
 This menu is a hub to launch the mod creator tools. **These creator tools have not been implemented yet.**
 - **Script Mod** opens the editor for creating scripting mods.
 - **Audio Mod** opens the editor for creating sound mods.
