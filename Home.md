@@ -12,4 +12,6 @@
 3. [Interface](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D-Interface)
 4. [Reporting Issue/Bugs](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BHelp%5D---Reporting-an-Issue-or-Bug)
 
+### [Development](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/%5BDevelopment%5D-Mod-Zip-File)
+
 ### [Supported Mods](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/wiki/Supported-Mods)
