@@ -12,7 +12,12 @@ The mods themselves that are built using our tools (unless otherwise stated) lev
 
 ## Installation
 
-Application Installation is fairly simple. You download the latest release from [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/releases). Create a folder that will contain the launcher, and simply extract the zip file contents to the that you created. After that simply run the **TelltaleModLauncher.exe** to run the launcher.
+Application Installation is fairly simple. 
+
+1. You download the latest release from [here](https://github.com/Telltale-Modding-Group/TelltaleModLauncher/releases). 
+2. Create a folder that will contain the launcher.
+3. Simply extract the zip file contents to the that you created. 
+4. After that simply run the **TelltaleModLauncher.exe** to run the launcher.
 
 ## Games Setup
 
