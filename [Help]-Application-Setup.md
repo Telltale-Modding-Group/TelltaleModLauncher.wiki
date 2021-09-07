@@ -27,7 +27,9 @@ This details how each game version should be setup.
 On the application setup, it will ask you to locate the **game executable** and also the **mods folder**. 
 
 - The **Game Executable** is located simply right in the Game Directory, should be named **WDC.exe**
-- The **Mods** folder in the case of ***The Walking Dead Definitive Series*** is simply the **Archives** folder which is located in the Game Directory.
+- The **Mods** folder in the case of ***The Walking Dead Definitive Series*** is simply the **Archives** folder which is located in the Game Directory. 
+
+**NOTE: IN VERSION 0.6.5 AND BEYOND THE "MODS" FOLDER FOR ALL GAME VERSIONS ARE SELECTED AUTOMATICALLY.**
 
 ### [Game Version] Other
 **THIS IS NOT REQUIRED FOR APPLICATION SETUP** 
